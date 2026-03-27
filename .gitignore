@@ -1,0 +1,22 @@
+# ML models and large assets
+models/
+offload/
+output/
+*.png
+*.jpg
+*.jpeg
+*.swp
+
+# Environment
+img_env/
+venv/
+__pycache__/
+*.pyc
+
+# Subprojects
+audio_gen/
+manhwa_gen/
+
+# Sensitive data
+.env
+config.py
